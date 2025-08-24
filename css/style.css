@@ -1,0 +1,26 @@
+h1{
+    font-weight: 800;
+    font-size: 80px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: black;
+}
+
+p{
+    font-family: Times;
+    font-size: 35px;
+    font-weight: 400;
+}
+
+button{
+    background-color: blue;
+    color: white;
+    width:250px;
+    font-size: 13px;
+    font-family: Arial;
+    font-weight: 400;
+    line-height: 30px;
+}
+
+button:hover{
+    background-color: green;
+}
